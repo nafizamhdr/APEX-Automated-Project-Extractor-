@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build / dist
+build/
+dist/
+*.egg
+
+# Project outputs
+out/
+*.aepx
+!backend/generator/templates/*.aepx
+!reference/*.aepx
+
+# Frame extraction artifacts
+frames/
+*.jpg
+*.jpeg
+*.png
+!**/docs/**/*.png
+!**/docs/**/*.jpg
+
+# Test video assets (track via Git LFS or external storage if needed)
+tests/*.mp4
+tests/*.mov
+
+# Frontend (Sprint 6)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Secrets / env
+.env
+.env.local
+*.pem
